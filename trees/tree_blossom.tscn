@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="mat_trunk"]
+albedo_color = Color(0.42, 0.3, 0.22, 1)
+
+[sub_resource type="CylinderMesh" id="mesh_trunk"]
+material = SubResource("mat_trunk")
+top_radius = 0.14
+bottom_radius = 0.24
+height = 0.9
+
+[sub_resource type="StandardMaterial3D" id="mat_crown"]
+albedo_color = Color(0.95, 0.6, 0.72, 1)
+
+[sub_resource type="SphereMesh" id="mesh_crown"]
+material = SubResource("mat_crown")
+radius = 0.85
+height = 1.1
+
+[node name="Tree" type="Node3D"]
+
+[node name="Trunk" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+mesh = SubResource("mesh_trunk")
+
+[node name="Crown" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
+mesh = SubResource("mesh_crown")
