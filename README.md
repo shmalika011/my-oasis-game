@@ -1,14 +1,18 @@
 ## Game concept
 **Title:** My Oasis  
 **Genre:** 3D Relaxing Idle / Clicker Prototype (Godot 4)  
-The player clicks on the screen to collect hearts and spends them to spawn trees on a floating low-poly island, gradually bringing a peaceful oasis to life. The goal is to build up heart generation, fill the island with nature, and rotate the camera to enjoy the scenery.
+The player clicks on the screen to collect hearts and spends them to spawn and arrange different objects on a floating low-poly island, gradually bringing a peaceful oasis to life. The goal is to progress through levels, build up heart generation, fill the island with nature, and enjoy the scenery.
 
 ## Current progress
 - [x] Basic project setup, floating island (`BaseMesh` and `GrassTop`), and pastel sky environment (`WorldEnvironment`) in Godot 4
-- [x] Core clicker loop, camera rotation, and tree spawning on `Marker3D` points (partially working: core spawning works, tree models and visuals are still being refined)
-- [ ] Pop-up floating heart animations on click
-- [ ] Day/night cycle and dynamic weather changes
-- [ ] Wandering low-poly animals, ambient audio, and final UI polish
+- [x] Core clicker loop, camera rotation, levels, and object spawning with multiple object types
+- [x] Ability to move and rearrange placed objects around the island
+- [x] Floating `+1 ♥` heart label pop-ups on click
+- [x] Day/night cycle with smooth color transitions between day, sunset, and night
+- [x] Relaxing background music
+- [ ] Click & upgrade filtering (separating UI clicks from world clicks)
+- [ ] Wandering low-poly animals
+- [ ] Sound effects (SFX) and final UI polish
 
 ## Prototype screenshots
 ![Island View](./screenshot1.png)  
@@ -27,8 +31,7 @@ The player clicks on the screen to collect hearts and spends them to spawn trees
 ## Semester 2 roadmap
 | Feature | Description | Priority |
 | --- | --- | --- |
-| Floating heart pop-ups | Spawn animated `+1 ♥` labels at the cursor position whenever the player clicks the screen | High |
 | Click & upgrade filtering | Separate UI button clicks from world clicks so pressing the upgrade button does not grant an extra click reward | High |
-| Day/night cycle | Gradually rotate `DirectionalLight3D` and transition `ProceduralSkyMaterial` colors between day, sunset, and night | Medium |
 | Low-poly animals | Add simple wandering animals (e.g., deer or sheep) that unlock as upgrade milestones and walk around the island | Medium |
-| Audio & Visual Polish | Add relaxing background music, chime SFX on tree spawn, and refined UI menus | Low |
+| SFX & Visual Polish | Add chime SFX on object spawn, particle effects, and refined UI menus | Low |
+| Dynamic Weather | Add optional weather effects such as gentle rain or drifting clouds to match the day/night cycle | Low |
